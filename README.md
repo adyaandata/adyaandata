@@ -12,7 +12,7 @@
 <a href="https://www.linkedin.com/in/adyaan-khan-972113332/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B8JQ8v6JnTHC%2FzjqPwGlvnQ%3D%3D"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="https://github.com/adyaandata"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="mailto:adyaank62@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<a href="YOUR_INSTAGRAM_URL"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+<a href="https://www.instagram.com/adyaan_khan143/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
 </p>
 
 <br>
